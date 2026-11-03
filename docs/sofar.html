@@ -204,12 +204,46 @@
           <article class="devlog-entry" id="entry-010">
             <div class="devlog-entry-header">
               <h2 class="devlog-entry-title">New Agent Workflow</h2>
-              <p class="devlog-entry-date">Oct. 12 - Oct. 19</p>
+              <p class="devlog-entry-date">Oct. 12 - Oct. 18</p>
             </div>
             <div class="devlog-entry-number">10</div>
             <h3>Nuking and Constructing</h3>
             <p>
               My agentic workflow was pretty complicated, and it threw errors a lot without producing any useful results. I wrote a new workflow plan, then told an AI agent to nuke all previous workflows and build a new one that followed my plan. The new workflow has only 3 agents, A-Scout, A-Researcher, and A-Writer, and no feedback loop at all. My plan is to build robust, useful tools and skills in this small-scale workflow, handle any errors that arise without complicating it, and then expand it to include agents that review the output and provide feedback.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-011">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Dividing the Workflow</h2>
+              <p class="devlog-entry-date">Oct. 19 - Oct. 25</p>
+            </div>
+            <div class="devlog-entry-number">11</div>
+            <h3>Research and Writing Workflows</h3>
+            <p>
+              After the pod session, I have divided the workflow into two parts: Research and Writing. The research workflow consists of three agents proposing many ideas in different categories, each aiming to improve the given manuscript: (1) clarification, (2) consistency, and (3) research ideas. At the end of the workflow, a human (me) has to check the ideas proposed by the agents. If the human agrees with the ideas, the agents improve them in 3 loops. The human will still give the final check. Otherwise, the operation is aborted. The human can also guide the agents toward a specific research direction at the start. After human review, the writing workflow incorporates the agents' proposed ideas into the manuscript.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-012">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">An Interface</h2>
+              <p class="devlog-entry-date">Oct. 26 - Nov. 2</p>
+            </div>
+            <div class="devlog-entry-number">12</div>
+            <h3>Making of the Interface</h3>
+            <p>
+              I have ensured that both the research and writing loops are robust to errors. To provide an interface where I can track where we are in the workflow and access the prompts proposed by the agents, I've built a locally hosted website. This has made it easy to track and manage the workflow.
             </p>
             <p class="entry-tags">
               <span class="tag">Workflow</span>
