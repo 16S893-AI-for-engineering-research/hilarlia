@@ -1,0 +1,147 @@
+{
+  "schema_version": 2,
+  "research_objective": "Improve the writing and scientific quality of Quantum Chameleon Problem with Quantum Markov Decision Processes. Prioritize correctness and evidence-grounded, testable improvements.",
+  "main_tex": "Work-In-Progress/QCPwQMDPs.tex",
+  "snapshot_roots": [
+    "Work-In-Progress",
+    "WINS-LatexInclusion",
+    "skills"
+  ],
+  "writer_files": [
+    "Work-In-Progress/QCPwQMDPs.tex",
+    "Work-In-Progress/LatexInclusion/Local-Catechism-Def.tex",
+    "Work-In-Progress/LatexInclusion/Local-Definitions.tex",
+    "Work-In-Progress/LatexInclusion/Local-Temp.bib"
+  ],
+  "revision_macro": "writerrevision",
+  "enable_research": true,
+  "enable_numerical": false,
+  "data_sharing_approved": false,
+  "launcher_argv": [
+    "/Users/ufukkeskin/Project/docs/automation/launchers/pi_nono_workflow_launcher.py",
+    "--nono",
+    "/Users/ufukkeskin/.local/bin/nono",
+    "--profile-source",
+    "/Users/ufukkeskin/.config/nono/profiles/mit-parley.json",
+    "--profile-sha256",
+    "bfe33794c8396021165213ba30832167aa6ec005d645ac4bbdf98cedf9386e56",
+    "--nono-sha256",
+    "15a6f27ca89e625c2e2dc590eae91432abf3c773adf4cf620191e385fd77e654",
+    "--node",
+    "/Users/ufukkeskin/.local/share/pi-node/node-v22.23.2-darwin-arm64/bin/node",
+    "--node-sha256",
+    "18e387c90ab8a8400183e8bdd396376e1e875b91b4c874b894dcade7b35bf572",
+    "--pi-cli",
+    "/Users/ufukkeskin/.pi/agent/install/releases/1.0.4/node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js",
+    "--pi-cli-sha256",
+    "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774",
+    "--pi-package",
+    "/Users/ufukkeskin/.pi/agent/install/releases/1.0.4/node_modules/@earendil-works/pi-coding-agent",
+    "--pi-package-sha256",
+    "9dfc5df9d69eff743fb313cabe921e60f4523abd0f1becb772bb6f3ea6d833bd",
+    "--parley-extension",
+    "/Users/ufukkeskin/.pi/agent/npm/node_modules/mit-parley-pi-extension",
+    "--parley-extension-sha256",
+    "9686a2cec6a739649ecedc4dbe8520147a1babc130c7ccc5cc80bae1752d0bfd",
+    "--python-bin",
+    "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3",
+    "--python-bin-sha256",
+    "d4f152f2a753c94e0e7935c8ebbe6b2609979e1df7898422b577d0076383d08b",
+    "--python-root",
+    "/Library/Frameworks/Python.framework/Versions/3.12",
+    "--jiti-package",
+    "/Users/ufukkeskin/.pi/agent/install/releases/1.0.4/node_modules/jiti",
+    "--tex-bin",
+    "/Library/TeX/texbin",
+    "--tex-root",
+    "/usr/local/texlive/2025",
+    "--latexmk",
+    "/Library/TeX/texbin/latexmk",
+    "--latexmk-sha256",
+    "6f172e0c4f222b2b5407ab87e6d86616a7f0823b8307132b6aea4713e4a3c567"
+  ],
+  "launcher_sha256": "2395bf0325735f4b4b944d8e4ad6ea264c577e9be230840dd69d455a435cf743",
+  "nono_profile_sha256": "bfe33794c8396021165213ba30832167aa6ec005d645ac4bbdf98cedf9386e56",
+  "build_argv": [
+    "latexmk",
+    "-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-outdir={output_dir}",
+    "{main_tex}"
+  ],
+  "limits": {
+    "exploration_rounds": 1,
+    "development_rounds": 1,
+    "max_selected": 1,
+    "max_steps": 50,
+    "max_stage_retries": 1,
+    "stage_timeout_sec": 1200,
+    "max_check_operators": 1000,
+    "max_check_seconds": 60,
+    "max_tool_calls": 40,
+    "max_output_tokens": 4000,
+    "max_stream_bytes": 8388608,
+    "max_artifact_bytes": 65536,
+    "max_snapshot_bytes": 209715200,
+    "max_cost_usd": 2.5
+  },
+  "roles": {
+    "mapper": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "text_reviewer": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "cosmetics_reviewer": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "scout": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "researcher": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "evaluator": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "numerical": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "writer": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    },
+    "verifier": {
+      "model": "MIT-parley/bedrock/claude-haiku-4-5",
+      "thinking": "medium"
+    }
+  },
+  "stage_roles": {
+    "manuscript_map": "mapper",
+    "text_review": "text_reviewer",
+    "cosmetics_review": "cosmetics_reviewer",
+    "research_audit": "mapper",
+    "scout_direct": "scout",
+    "scout_adjacent": "scout",
+    "researcher": "researcher",
+    "selection": "evaluator",
+    "development": "researcher",
+    "design_review": "evaluator",
+    "numerical": "numerical",
+    "evaluator": "evaluator",
+    "editorial_decision": "text_reviewer",
+    "writer": "writer",
+    "final_text": "text_reviewer",
+    "final_cosmetics": "cosmetics_reviewer",
+    "final_science": "evaluator",
+    "verifier": "verifier"
+  }
+}

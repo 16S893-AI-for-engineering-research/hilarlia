@@ -18,7 +18,6 @@
           <li><a href="index.html">About Me</a></li>
           <li><a href="project.html" aria-current="page">My Project</a></li>
           <li><a href="sofar.html">So Far</a></li>
-          <li><a href="blog.html">Blog</a></li>
         </ul>
       </nav>
     </div>
@@ -50,6 +49,25 @@
             to support the research and how I evaluate their contributions.
           </p>
         </section>
+        <section aria-labelledby="agent-workflow">
+          <h2 id="agent-workflow">How I use the agents</h2>
+          <p>
+            Here's how I use the agents. Scout helps me find and check sources. Researcher
+            suggests corrections or useful next steps; Writer makes those changes in a
+            separate copy. The controller checks the edits and builds both PDFs before
+            the new version is published.
+          </p>
+          <p>
+            Afterward, Correcter can leave a few ideas for the next run. It can't change
+            or hold up the version that just came out. The next Researcher decides whether
+            those ideas are worth pursuing.
+          </p>
+          <figure class="visual-figure">
+            <img src="assets/agent-workflow.svg" width="2500" height="1400"
+                 alt="Two-part diagram: the workflow and next-run feedback loop are on the left; the public prompt, skill, and tool folders plus the local-only Paper, Agent-Outputs runs, and AI-Versions folders are on the right.">
+            <figcaption>Left: how the agents work together. Right: where the prompts, skills, tools, run records, and saved paper versions live. Paper and run folders stay local. <a href="assets/agent-workflow.svg" target="_blank" rel="noopener">Open the full-size SVG</a>.</figcaption>
+          </figure>
+        </section>
         <section aria-labelledby="current-work">
           <h2 id="current-work">Current work</h2>
           <!-- Replace this note with a dated summary of your actual latest work. -->
@@ -66,9 +84,31 @@
           <p>Each update can include the question being investigated, the approach, the role of AI tools, and what was independently checked.</p>
           <p>
             This page will hold the latest state of the project.
-            Earlier steps belong in <a href="sofar.html">So Far</a>, while informal reflections belong in the <a href="blog.html">Blog</a>.
+            Earlier steps belong in <a href="sofar.html">So Far</a>.
           </p>
         </section>
+
+        <section aria-labelledby="workflow-presentation">
+          <h2 id="workflow-presentation">Workflow Presentation</h2>
+          <p>A presentation on the agent workflow and research methodology:</p>
+          <div class="visual-toggle">
+            <a class="deck-launch" href="assets/Workflow-Presentation.pptx" target="_blank" rel="noopener">Workflow Presentation (PPTX)</a>
+          </div>
+        </section>
+
+        <section aria-labelledby="lightning-talk">
+          <div class="visual-toggle">
+            <a class="deck-launch" href="lightning-talk.html" target="_blank" rel="noopener">Lightning Talk</a>
+          </div>
+        </section>
+
+        <section aria-labelledby="bbpssw-lean">
+          <h2 id="bbpssw-lean">BBPSSW Lean Code</h2>
+          <div class="visual-toggle">
+            <a class="deck-launch" href="lean-bbpssw.html" target="_blank" rel="noopener">BBPSSW Lean Code</a>
+          </div>
+        </section>
+
       </div>
     </div>
   </main>

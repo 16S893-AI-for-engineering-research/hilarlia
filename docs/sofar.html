@@ -18,52 +18,312 @@
           <li><a href="index.html">About Me</a></li>
           <li><a href="project.html">My Project</a></li>
           <li><a href="sofar.html" aria-current="page">So Far</a></li>
-          <li><a href="blog.html">Blog</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="container page-main">
-    <div class="page-layout">
-      <aside class="page-aside" aria-label="Related page">
-        <img src="assets/notebook.svg" alt="" width="300" height="250">
-        <p>A record of the process<br>Decisions, attempts, and lessons<br><a href="project.html">The current project →</a></p>
+  <main id="main" class="devlog-main">
+    <div class="container devlog-container">
+      <aside class="devlog-sidebar">
+        <nav class="devlog-nav" aria-label="Timeline entries">
+          <h2>Timeline</h2>
+          <ul class="devlog-nav-list">
+            <li><a href="#entry-001">Research Direction</a></li>
+            <li><a href="#entry-002">Portfolio Foundation</a></li>
+            <li><a href="#entry-003">Site Organization</a></li>
+            <li><a href="#entry-004">Artistic Enhancement</a></li>
+            <li><a href="#entry-005">Repository Organization</a></li>
+            <li><a href="#entry-006">Presentation Prep</a></li>
+            <li><a href="#entry-007">Formal Verification</a></li>
+            <li><a href="#entry-008">Agent Foundations</a></li>
+            <li><a href="#entry-009">Agent Iterations</a></li>
+          </ul>
+        </nav>
       </aside>
-      <div class="prose">
-        <header class="page-heading">
+
+      <div class="devlog-content">
+        <header class="devlog-header">
           <h1>So Far</h1>
-          <p class="lead">The process, one step at a time.</p>
-          <p>A chronological notebook of the steps behind the portfolio and the research.</p>
+          <p class="devlog-subtitle">The process, one step at a time.</p>
+          <p class="devlog-description">A chronological notebook of the steps behind the portfolio and the research.</p>
         </header>
-        <ol class="timeline">
-          <li>
-            <p class="step">01 · Research direction</p>
-            <h2>Outline the question</h2>
+
+        <div class="devlog-entries">
+          <article class="devlog-entry" id="entry-001">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Research Direction</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">01</div>
+            <h3>Outline the question</h3>
             <p>
               The initial project description focuses on quantum sequential decision-making:
               complexity bounds for approximately optimal decisions and algorithms with optimal complexity.
             </p>
-          </li>
-          <li>
-            <p class="step">02 · Portfolio foundation</p>
-            <h2>Start with a simple page</h2>
+            <p class="entry-tags">
+              <span class="tag">Research</span>
+              <span class="tag">Planning</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-002">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Portfolio Foundation</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">02</div>
+            <h3>Start with a simple page</h3>
             <p>
               The first version of this portfolio brought together an introduction,
               the project description, and contact information in a single HTML file.
             </p>
-          </li>
-          <li>
-            <p class="step">03 · A place for the work</p>
-            <h2>Give each kind of update a home</h2>
+            <p class="entry-tags">
+              <span class="tag">Web Design</span>
+              <span class="tag">Setup</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-003">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Site Organization</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">03</div>
+            <h3>Give each kind of update a home</h3>
             <p>
               The site is now organized into About Me, My Project, So Far, and Blog,
               separating the latest research from the history and the informal notes.
             </p>
-          </li>
-        </ol>
-        <!-- Add new <li> entries above with your actual dates and completed steps. -->
-        <section class="note" aria-labelledby="next-entry">
+            <p class="entry-tags">
+              <span class="tag">Architecture</span>
+              <span class="tag">Iteration</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-004">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Artistic Enhancement</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">04</div>
+            <h3>Added an animated artwork</h3>
+            <p>
+              Asked ChatGPT to produce an artwork similar to Emmanuel Candès' personal website where, instead, it takes place at Stata Center instead of Stanford. Used ChatGPT-Astra with Maximum thinking to produce such a nice artwork, and put animation on it (also an easter egg).
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Design</span>
+              <span class="tag">Animation</span>
+              <span class="tag">AI</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-005">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Repository Organization</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">05</div>
+            <h3>Organized the repository</h3>
+            <p>
+              Asked ChatGPT to organize the repository, and summarize the folder structure in ReadME file.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Documentation</span>
+              <span class="tag">Organization</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-006">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Presentation Prep</h2>
+              <p class="devlog-entry-date">Sep. 13 - Sep. 19</p>
+            </div>
+            <div class="devlog-entry-number">06</div>
+            <h3>Lightning Talk</h3>
+            <p>
+              Added a lightning talk to prepare for a 3-minutes presentation, as instructed in the class. Produced illustrative visuals to give a clearer picture. Entire process took $20, mostly due to the pictures.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Presentation</span>
+              <span class="tag">Visuals</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-007">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Formal Verification</h2>
+              <p class="devlog-entry-date">Sep. 20 - Sep. 26</p>
+            </div>
+            <div class="devlog-entry-number">07</div>
+            <h3>Reproducing a Paper's Result</h3>
+            <p>
+              I had an AI Agent write a Lean code that verifies the result of a seminal paper in my field, as part of the class assignment.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Verification</span>
+              <span class="tag">AI</span>
+              <span class="tag">Lean</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-008">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Agent Foundations</h2>
+              <p class="devlog-entry-date">Sep. 27 - Oct. 4</p>
+            </div>
+            <div class="devlog-entry-number">08</div>
+            <h3>Started setting up AI agents</h3>
+            <p>
+              I wrote skills to be used for AI agents, which instruct them how to write and cite papers within the house style of my group, and typesetting the mathematical equations.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">AI Workflow</span>
+              <span class="tag">Setup</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-009">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Agent Iterations</h2>
+              <p class="devlog-entry-date">Oct. 5 - Oct. 11</p>
+            </div>
+            <div class="devlog-entry-number">09</div>
+            <h3>Made several iterations with AI agents</h3>
+            <p>
+              Set up an agentic workflow with 6 sub-agents. However, the workflow always halts because an agent makes a mistake, and it wastes a lot of budget. A small-scale workflow will be needed.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-010">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">New Agent Workflow</h2>
+              <p class="devlog-entry-date">Oct. 12 - Oct. 18</p>
+            </div>
+            <div class="devlog-entry-number">10</div>
+            <h3>Nuking and Constructing</h3>
+            <p>
+              My agentic workflow was pretty complicated, and it threw errors a lot without producing any useful results. I wrote a new workflow plan, then told an AI agent to nuke all previous workflows and build a new one that followed my plan. The new workflow has only 3 agents, A-Scout, A-Researcher, and A-Writer, and no feedback loop at all. My plan is to build robust, useful tools and skills in this small-scale workflow, handle any errors that arise without complicating it, and then expand it to include agents that review the output and provide feedback.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-011">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Dividing the Workflow</h2>
+              <p class="devlog-entry-date">Oct. 19 - Oct. 25</p>
+            </div>
+            <div class="devlog-entry-number">11</div>
+            <h3>Research and Writing Workflows</h3>
+            <p>
+              After the pod session, I have divided the workflow into two parts: Research and Writing. The research workflow consists of three agents proposing many ideas in different categories, each aiming to improve the given manuscript: (1) clarification, (2) consistency, and (3) research ideas. At the end of the workflow, a human (me) has to check the ideas proposed by the agents. If the human agrees with the ideas, the agents improve them in 3 loops. The human will still give the final check. Otherwise, the operation is aborted. The human can also guide the agents toward a specific research direction at the start. After human review, the writing workflow incorporates the agents' proposed ideas into the manuscript.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-012">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">An Interface</h2>
+              <p class="devlog-entry-date">Oct. 26 - Nov. 2</p>
+            </div>
+            <div class="devlog-entry-number">12</div>
+            <h3>Making of the Interface</h3>
+            <p>
+              I have ensured that both the research and writing loops are robust to errors. To provide an interface where I can track where we are in the workflow and access the prompts proposed by the agents, I've built a locally hosted website. This has made it easy to track and manage the workflow.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-013">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Human Dialog Box</h2>
+              <p class="devlog-entry-date">Nov. 3 - Nov. 9</p>
+            </div>
+            <div class="devlog-entry-number">13</div>
+            <h3>Added a dialog box for human input</h3>
+            <p>
+              To involve more human input to lead the ideas proposed by the researcher, I have put a dialog box for the human reader in the website that will be sent to the agents in the next loop of research. This way, I have observed that agents pay enough attention to the human input, however, the ideas proposed by researchers lack good quality. In the next weeks, I will try to improve on this issue
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-014">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Agent restructuring</h2>
+              <p class="devlog-entry-date">Nov. 10 - Nov. 16</p>
+            </div>
+            <div class="devlog-entry-number">14</div>
+            <h3>One agent comes, one agent goes</h3>
+            <p>
+              I got rid of the Scout agent. This is because I concluded that Researcher agent has enough context to download papers, read papers and propose a research idea. Also, since it read all the papers itself, it has better grasp on it. I added a second Researcher (with same accesses) that can disscuss those ideas together to improve the quality of the research ideas proposed. At the end, I have seen some improvements. However, more work is needed to improve the research quality. I will keep working on this issue.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-015">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Human Papers</h2>
+              <p class="devlog-entry-date">Nov. 17 - Nov. 23</p>
+            </div>
+            <div class="devlog-entry-number">15</div>
+            <h3>Added a papers folder supplied by the human</h3>
+            <p>
+              I think that the research quality of the Researchers is due to the fact that they can download only open-access papers, which can be a very noisy dataset. For this matter, I downloaded a collection of (what I think as) great papers. I asked Pi to make a folder where the human can put its own papers, and Researchers will prioritize reading those papers before leaning on the paper they find in the internet. This way, the agents can be trained to know how does a good research paper look like. After this, the agents were able to output better-quality ideas
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          <article class="devlog-entry" id="entry-016">
+            <div class="devlog-entry-header">
+              <h2 class="devlog-entry-title">Improving any Manuscript</h2>
+              <p class="devlog-entry-date">Nov. 24 - Nov. 30</p>
+            </div>
+            <div class="devlog-entry-number">16</div>
+            <h3>Restructuring the Project for any Manuscript</h3>
+            <p>
+              I was concerned that this project may not be generalizable to other people who wants to do a research in another topic, because the instructions of the agents were on improving the specific manuscript I have supplied and to find ideas on the topic of quantum MDPs. For this reason, I asked Pi to change the infrastructure so that agents will first try to infer the topic of the manuscript put by the human, and try to improve it. I think this is a good way to conclude it so that everyone can benefit from it.
+            </p>
+            <p class="entry-tags">
+              <span class="tag">Workflow</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Lessons</span>
+            </p>
+          </article>
+
+          
+          
+        </div>
+
+        <section class="devlog-note" aria-labelledby="next-entry">
           <h2 id="next-entry">The next entry</h2>
           <p>Research milestones will be added as they happen, with the approach, what worked, what did not, and links to supporting materials.</p>
         </section>
