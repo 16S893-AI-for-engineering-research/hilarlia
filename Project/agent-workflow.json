@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "provider": "MIT-parley",
+  "roles": {
+    "A-Researcher": {
+      "model": "MIT-parley/openai/gpt-6-luna",
+      "thinking": "high",
+      "max_output_tokens": 128000
+    },
+    "A-Researcher-2": {
+      "model": "MIT-parley/openai/gpt-6-luna",
+      "thinking": "medium",
+      "max_output_tokens": 5000
+    },
+    "A-Auditor": {
+      "model": "MIT-parley/openai/gpt-6-luna",
+      "thinking": "high",
+      "max_output_tokens": 16000
+    },
+    "A-Writer": {
+      "model": "MIT-parley/openai/gpt-6-luna",
+      "thinking": "high",
+      "max_output_tokens": 30000
+    },
+    "A-Correcter": {
+      "model": "MIT-parley/openai/gpt-6-luna",
+      "thinking": "high",
+      "max_output_tokens": 12000
+    }
+  },
+  "standalone_roles": {},
+  "limits": {
+    "stage_timeout_sec": 1800,
+    "preflight_timeout_sec": 90,
+    "build_timeout_sec": 300,
+    "max_stream_bytes": 33554432,
+    "max_artifact_bytes": 1048576,
+    "max_scout_retries": 1,
+    "max_ideas": 20,
+    "max_papers": 20,
+    "min_scout_papers": 5,
+    "max_paper_bytes": 15728640,
+    "max_total_download_bytes": 314572800,
+    "max_total_input_tokens": 200000000,
+    "max_total_output_tokens": 500000,
+    "max_cost_usd": 20.0,
+    "max_resume_extra_cost_usd": 10.0
+  },
+  "paths": {
+    "paper": "Paper",
+    "reference_papers": "Reference-Papers",
+    "outputs": "Agent-Outputs",
+    "versions": "AI-Versions",
+    "writing_skill": "skills/skills-paper_writing.md",
+    "citation_skill": "skills/skills-paper_citation.md",
+    "citation_preferences": "skills/BetterBibTeX-preferences.json",
+    "nono_launcher": "paper_workflow/nono_launcher.py"
+  }
+}

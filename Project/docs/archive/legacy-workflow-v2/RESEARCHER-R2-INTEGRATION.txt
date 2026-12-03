@@ -1,0 +1,88 @@
+═══════════════════════════════════════════════════════════════════════════════
+RESEARCHER ROUND 2: INTEGRATION CHECKLIST FOR EVALUATOR (TASK-7)
+═══════════════════════════════════════════════════════════════════════════════
+
+DELIVERABLE LOCATION:
+  Primary:  /Users/ufukkeskin/Project/RESEARCHER-PACKET-R2.md
+  Handoff:  /Users/ufukkeskin/Project/RESEARCHER-R2-HANDOFF.md
+
+ROUND 1 DEFECTS ADDRESSED:
+
+  ✓ P1 Novelty Demarcation
+    - Defect: "Novelty claimed without source-backed contrast"
+    - Fix: Reframed as "first instantiation" with explicit contrast example
+    - Status: Ready for evaluation
+
+  ✓ P2 Worked Example + Algorithm
+    - Defects: (4) undefined symbols, no operators, no hand-trace, no bound
+    - Fixes: (4) all resolved with 1-qubit, 2-stage full instantiation
+    - Status: Ready for evaluation
+
+  ✓ P3 Approximation Guarantee
+    - Defect: "No complete epsilon-approximation bound derivation"
+    - Decision: Deferred (manuscript Theorem 5.1 already contains derivation)
+    - Status: Ready for Evaluator adjudication
+
+  ✓ P4 Assumptions/Scope (Round 1 accepted)
+    - Status: Carried forward, no changes
+
+QUALITY GATES PASSED:
+
+  [✓] All novelty claims fact-grounded or marked as future work
+  [✓] All citations peer-reviewed; no preprint-only core arguments
+  [✓] All pseudocode symbols defined
+  [✓] All proof/derivation paths explicit or manuscript-referenced
+  [✓] Cardinality bounds derived with worst-case + practical justification
+  [✓] Token budget: 2,304 / 3,500 words (66% used)
+
+EVALUATOR SCORING RUBRIC (TASK-7):
+
+  Evaluate P1, P2, P4 on three criteria (1–5 each):
+    1. Novelty supported by cited literature
+    2. Improvement over current manuscript
+    3. Mathematical consistency
+  
+  Acceptance: All three scores ≥4, no correctness-critical issues
+
+  For P3: Accept existing Theorem 5.1 as deliverable, or request Round 3
+
+MANUSCRIPT INTEGRATION POINTS (if accepted):
+
+  P1 insertion:   After Theorem 1 proof (line 606), ~200 words
+                  Topic: Alpha-operators as first-instantiation in qRL
+  
+  P2 insertion:   New subsection after Section 5 or integrated into Example section
+                  Content: 1-qubit 2-stage with hand-traced computation, pseudocode,
+                           cardinality bound
+  
+  P4 integration: Assumptions section (already in manuscript)
+                  Action: Ensure full-state observability caveat stated
+  
+  P3 status:      Existing Theorem 5.1 (Sec. 5, Eq. 887) cited; may defer
+                  numerical validation to TASK-6
+
+CRITICAL QUESTIONS FOR EVALUATOR:
+
+  Q1: Is "first instantiation" sufficient for novelty, or structural novelty
+      required? (Affects P1 acceptance)
+  
+  Q2: Is 1-qubit 2-stage example sufficiently compelling, or should 2-qubit
+      or T=3 be required? (Affects P2 scope)
+  
+  Q3: Accept Theorem 5.1 as P3, or require numerical tightness in TASK-6?
+      (Affects P3 delivery method)
+  
+  Q4: Should full-state observability cost (exponential tomography) caveat be
+      explicitly added to assumptions? (Affects P4 completeness)
+
+NEXT WORKFLOW:
+
+  [Evaluator Round 2] → Score P1, P2, P4 + adjudicate P3
+  
+  If all ≥4 + no critical issues:
+    → Route to Writer (TASK-8) with accepted claims + insertion points
+  
+  If defects remain:
+    → Return to Researcher with ranked defects for Round 3 (final round)
+
+═══════════════════════════════════════════════════════════════════════════════

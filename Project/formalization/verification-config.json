@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "lean_toolchain": "leanprover/lean4:v4.19.0",
+  "lean_binary_sha256": "5c1fe58db7d10b1cd0ddff1a1cbc49db2396fff9c6c983cc3b49f1c5c1ae241b",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "max_certificates": 2,
+  "max_source_bytes": 16384,
+  "max_assumptions": 12,
+  "max_assumption_bytes": 1000,
+  "max_metadata_bytes": 2000,
+  "max_proof_log_excerpt_bytes": 8192,
+  "stage_timeout_sec": 120,
+  "max_stream_bytes": 262144,
+  "max_output_bytes": 1048576,
+  "required_certificate_type": "PolicyLoss.FiniteMDP.ClassBoundCertificate",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allowed_import_roots": [
+    "PolicyLoss",
+    "Mathlib"
+  ]
+}

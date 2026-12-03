@@ -1,0 +1,10 @@
+# Deprecated v1 role sandbox sketch; no runner loads this file.
+# V2 uses the explicit per-job permissions and verified launcher described below.
+# This pointer is documentation, NOT executable sandbox enforcement.
+schema_version: 2
+runtime_config: docs/automation/workflow.config.json
+role_instructions: Agent-Allocations.md
+launcher_contract: docs/automation/LAUNCHER-CONTRACT.md
+live_execution_ready: false
+# Set up and verify a whole-process sandbox adapter; never restore unrestricted
+# host pi/read,bash commands as a substitute for permission enforcement.
